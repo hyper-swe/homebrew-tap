@@ -38,23 +38,23 @@ class Mgit < Formula
   on_macos do
     on_arm do
       depends_on "hyper-swe/tap/libkrunfw"
-      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.3/mgit_0.8.3_darwin_arm64.tar.gz"
-      sha256 "82cc5d871c31baf1c8685d452d843267c4e47354b6bea3ee9237cfe2a2b4c999"
+      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.4/mgit_0.8.4_darwin_arm64.tar.gz"
+      sha256 "641696a34858417e8775fe8327e0dd2278039b48ea93a633412c6764a930a5ce"
     end
     on_intel do
-      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.3/mgit_0.8.3_darwin_amd64.tar.gz"
-      sha256 "a4040fc3024fb47ea9852b3754a2259f79370dab756ec23b0970053f3f9e31da"
+      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.4/mgit_0.8.4_darwin_amd64.tar.gz"
+      sha256 "95414cace13d9b089366b5cf523eecad62c2d41e94a9148db9e429f3f6a5b60f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.3/mgit_0.8.3_linux_arm64.tar.gz"
-      sha256 "72943b0ec9f4002ecd40b37eb6c413285fe1716805a0733ba7070717837f8093"
+      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.4/mgit_0.8.4_linux_arm64.tar.gz"
+      sha256 "45110a4a546e066a63fe93b1172ee43e489914d31a12ebdcecfb2e9860da9c24"
     end
     on_intel do
-      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.3/mgit_0.8.3_linux_amd64.tar.gz"
-      sha256 "9593740108fbda64affc7aae100e97b41701453c1ed61f9ca97f1127d6aff343"
+      url "https://github.com/hyper-swe/mgit/releases/download/v0.8.4/mgit_0.8.4_linux_amd64.tar.gz"
+      sha256 "c6621d2204183dec4f8e9263454b27988745db157e9d8d528ecde7fbd847f85a"
     end
   end
 
